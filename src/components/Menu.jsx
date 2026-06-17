@@ -1,0 +1,1 @@
+import { foodItems } from '../data/foodData';
